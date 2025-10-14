@@ -38,7 +38,7 @@ for the signal to go through.
 Distance affects TCP and UDP throughput by an inverse relation. The greater the distance, the lower the overall throughput. We can draw this conclusion by observing the data, and intuitively, the conclusion can be drawn realizing that the signal is weaker the greater the distance is. 
 
 **2. At what distance does significant packet loss occur for UDP?**
-Significant packet loss occurs at 5m for UDP. There was also a spike in packet loss at 2m, however that make have been because of physical obstacles also being in the way at that time, in addition to the distance. 
+Significant packet loss occurs at 5m for UDP. There was also a spike in packet loss at 2m, however that may have been because of physical obstacles also being in the way at that time, in addition to the distance. 
 
 **3. Why does UDP experience more packet loss than TCP?**
 UDP experiences greater packet loss than TCP because UDP does not provide congestion control. If a network is congested or a router is full, UDP is unable to detect that. It continuously sends data without checking the connection, meaning some of the packets may get loss if a connection isn't properly established or a network is full.

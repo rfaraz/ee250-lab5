@@ -35,11 +35,15 @@ for the signal to go through.
 
 ## Part 2 Question Answers
 **1. How does distance affect TCP and UDP throughput?**
+Distance affects TCP and UDP throughput by an inverse relation. The greater the distance, the lower the overall throughput. We can draw this conclusion by observing the data, and intuitively, the conclusion can be drawn realizing that the signal is weaker the greater the distance is. 
 
 **2. At what distance does significant packet loss occur for UDP?**
 
 **3. Why does UDP experience more packet loss than TCP?**
+UDP experiences greater packet loss than TCP because UDP does not provide congestion control. If a network is congested or a router is full, UDP is unable to detect that. It continuously sends data without checking the connection, meaning some of the packets may get loss if a connection isn't properly established or a network is full.
 
 **4. What happens if we increase the UDP bandwidth (-b 100M)?**
+If we increase UDP bandwidth by a smaller amount, the throughput increases. More packets are delivered successfully and the overall reliability increases. However, when we increase the UDP bandwidth by too large of an amount, the reliability begins to decrease once again. There is much higher packet loss, which likely occurs because the bandwidth exceeds the network's capacity. 
 
 **5. Would performance be different on 5 GHz Wi-Fi vs. 2.4 GHz?**
+Yes, there is a significant difference in performance between 5 GHz and 2.4 GHz wifi. The lower the frequency, the longer the wavelength. Speed wise, the 5 GHz wifi performs better, because the shorter distance results in less interference and quicker delivery. Less interference also means more reliability and lower packet loss. Distance wise, the 2.4 GHz wifi performs better, as the longer wavelength allows the signals to travel for a longer range. 
